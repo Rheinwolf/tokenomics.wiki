@@ -19,6 +19,22 @@ Limits only exist on subscriptions, and only after the first answer in a session
 
 The folder is not a git repository, git is not installed, or you answered *No* to project + git in `/tokenomics-setup`.
 
+## Git is missing, slow or the folder is unusual
+
+Tokenomics never waits for git and never shows an error for it:
+
+- **Git not installed** or the folder is not a repository: project, branch and changed lines are simply left out. The rest of the bar works as usual.
+- **Git is slow** (very large repositories): each git command is stopped after 5 seconds. Branch and changed lines are then left out until the next refresh, which tries again.
+- **Unusual output** (cut-off lines, odd file names, Unicode): lines Tokenomics cannot read are skipped, never guessed.
+
+## Offline or the ECB is unreachable
+
+With the daily ECB rate switched on, the converted value uses the last rate fetched that day. If there is none, only dollars are shown. Nothing blocks the bar, and Tokenomics tries again later.
+
+## Odd numbers from Claude Code
+
+Negative, missing or invalid figures are hidden, never shown as `NaN` or `-1%`. Limits above 100 % stay red with `▲`.
+
 ## The cost looks different from my invoice
 
 The figure is a client-side estimate at list prices. See [[The cost figure]].
