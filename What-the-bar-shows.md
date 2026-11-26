@@ -4,7 +4,7 @@ From left to right:
 
 | Segment | Example | Notes |
 |---|---|---|
-| Name and version | `Tokenomics 0.6.1` | always first |
+| Name and version | `Tokenomics 0.7.0` | always first |
 | Session time | `1h30m` | since the session started (a resumed session counts from its first start) |
 | Cost or value | `API value this session: $4.37` | see [[The cost figure]] |
 | 5-hour limit | `5h limit 41% · resets in 1h59m` | subscriptions only |
@@ -13,7 +13,11 @@ From left to right:
 | Model | `Opus 5.5` | |
 | Project and git | `my-project · main ✗` | folder name, branch, `✗` = uncommitted changes |
 | Lines | `+120 / −30 lines` | uncommitted lines against the last commit; per file in the changes pane (`/tokenomics-changes`) |
+| Cost per line | `$0.02 / line` | session cost divided by the changed lines; just for fun, not a measure of quality |
+| Today | `today $12.40` | cost or API value of all sessions today on this computer; shown once there is more than one session |
 
-Limits and context use the [[Traffic light]].
+Limits and context use the [[Traffic light]]. With a cost warning set in [[Setup]], the cost does too: `△` at the first amount, `▲` at the second.
+
+With the **limit notice** on, a short notice like `Tokenomics: ▲ 5h limit 78% · resets in 1h20m` appears once when a limit goes above 75 %, and again only after that limit has reset.
 
 **Nothing is guessed.** If Claude Code does not provide a value (for example limits on API billing, or context before the first answer), that segment is simply left out.

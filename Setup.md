@@ -24,9 +24,19 @@ Each item is asked on its own, with an example, and answered with **Yes** or **N
 | Model | `Opus 5.5` | |
 | Project + git | `my-project · main ✗` | runs three read-only git commands locally; *No* runs none |
 | Changed lines | `+120 / −30 lines` | only asked if project + git is *Yes* |
+| Cost per line | `$0.02 / line` | only asked if changed lines is *Yes* |
+| Today's total | `today $12.40` | all sessions today on this computer, stored locally |
 | Session time | `1h30m` | |
 
 The cost figure always shows. To change a single answer later, simply run the setup again.
+
+## Cost warning
+
+The cost turns yellow `△` at the first amount and red `▲` at the second, in USD. Choose `$10 / $25`, **No warning**, or type your own under **Other**: `5/20`, `$5 - $20` or a single amount like `8` (yellow only).
+
+## Limit notice
+
+*Yes* shows a short notice when a 5h or 7d limit goes above 75 %, once per limit and reset period. Only asked if usage limits are shown.
 
 ## Second currency
 
@@ -47,4 +57,4 @@ If the ECB has no rate for your currency, or you are offline, the converted valu
 
 ## Saved for every session
 
-Your choices are stored in Claude Code's local plugin store and apply to every session. `/tokenomics-reset` goes back to the defaults (everything visible, USD only) and keeps your language.
+Your choices are stored in Claude Code's local plugin store and apply to every session. `/tokenomics-reset` goes back to the defaults (everything visible, USD only, no cost warning, limit notice on) and keeps your language.

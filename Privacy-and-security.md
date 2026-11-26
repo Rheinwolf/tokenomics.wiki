@@ -25,7 +25,12 @@ They change nothing and contact no server. Answer *No* to project + git in `/tok
 
 ## What it stores
 
-Only your setup choices, in Claude Code's local plugin store.
+In Claude Code's local plugin store, on your computer only:
+
+- your setup choices
+- today's session costs for the daily total: one number per session, keyed by its start time, replaced the next day
+- which limit periods were already announced, so the limit notice shows only once
+- if you opted in, the day's ECB rate for your currency
 
 ## Reporting a security problem
 
