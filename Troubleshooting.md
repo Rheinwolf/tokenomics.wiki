@@ -17,7 +17,7 @@ Limits only exist on subscriptions, and only after the first answer in a session
 
 ## No project or branch
 
-The folder is not a git repository, git is not installed, or *Project + git* is unticked in `/tokenomics-setup`.
+The folder is not a git repository, git is not installed, or you answered *No* to project + git in `/tokenomics-setup`.
 
 ## The cost looks different from my invoice
 

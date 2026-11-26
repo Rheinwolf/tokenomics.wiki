@@ -58,7 +58,7 @@ Details in [CONTRIBUTING.md](https://github.com/Rheinwolf/tokenomics/blob/main/C
 
 ## After installing
 
-- Run `/tokenomics-setup` once. Your choices are saved and apply in every session and project. Until then the defaults are used: normal detail, everything visible, USD only.
+- Run `/tokenomics-setup` once. Your choices are saved and apply in every session and project. Until then everything is visible and only USD is shown.
 - You can switch Tokenomics off any time in Claude Code's plugin management, also for single projects.
 - Updates arrive through the plugin management. The bar always starts with its version (`Tokenomics x.y.z`). All versions: [Releases](https://github.com/Rheinwolf/tokenomics/releases).
 

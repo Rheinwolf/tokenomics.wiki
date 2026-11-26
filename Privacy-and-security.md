@@ -21,7 +21,7 @@ Only if you choose *Daily ECB rate* in `/tokenomics-setup`: once per day Tokenom
 | `git status --porcelain` | the `✗` for uncommitted changes |
 | `git diff --numstat HEAD` | `+/− lines` |
 
-They change nothing and contact no server. Untick **Project + git** in `/tokenomics-setup` and none of them runs.
+They change nothing and contact no server. Answer *No* to project + git in `/tokenomics-setup` and keep the changes pane closed, and none of them runs.
 
 ## What it stores
 
