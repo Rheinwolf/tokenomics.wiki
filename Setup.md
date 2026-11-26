@@ -17,8 +17,8 @@ Setup and explain texts exist in English, Deutsch, Français, Español, Italiano
 | Level | Shows |
 |---|---|
 | Compact | cost, limits and context, no reset times |
-| Normal (default) | adds reset times, model, project + git branch and session time |
-| Full | adds uncommitted lines (`+120 / −30 lines`) |
+| Normal (default) | adds reset times, model, project + git branch, changed lines (`+120 / −30 lines`) and session time |
+| Full | also shows the exchange rate used |
 
 You can switch later with `/tokenomics`.
 
@@ -32,9 +32,14 @@ Unticking *Project + git* also stops the git commands completely; see [[Privacy 
 
 Dollars always stay. Optionally add EUR, GBP, CHF or any currency code you type.
 
-## Step 4: Fixed rate
+## Step 4: Rate
 
-Type how much 1 USD is in your currency, e.g. `0.92`. Tokenomics never fetches live rates. In full mode the rate is shown next to the converted value: `$4.37 (≈ 4.02 EUR @ 0.92)`.
+Two choices:
+
+- **Daily ECB rate (internet)**: opt-in. Once per day Tokenomics downloads the European Central Bank's public reference rates (about 30 currencies). Full mode shows the date: `$4.37 (≈ 4.16 EUR · ECB 2026-11-26)`. See [[Privacy and security]].
+- **Fixed rate**: type how much 1 USD is in your currency under **Other**, e.g. `0.92`. No internet at all. Full mode shows the rate: `$4.37 (≈ 4.02 EUR @ 0.92)`.
+
+If the ECB has no rate for your currency, or you are offline, the converted value is left out (the last known rate of the day is kept).
 
 ## Saved for every session
 

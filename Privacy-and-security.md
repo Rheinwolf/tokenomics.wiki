@@ -1,6 +1,10 @@
 # Privacy and security
 
-**Tokenomics sends nothing anywhere.** No network requests, no telemetry, nothing loaded from the internet.
+**Tokenomics sends nothing about you anywhere.** No telemetry. By default no network requests at all.
+
+## The only network request (opt-in)
+
+Only if you choose *Daily ECB rate* in `/tokenomics-setup`: once per day Tokenomics downloads the public reference rates of the European Central Bank from `https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml`. No account, no key, no data about you in the request (the ECB's server sees your IP address, as with any website). The result is cached for the day. With a fixed rate or USD only, no request is made.
 
 ## What it reads
 

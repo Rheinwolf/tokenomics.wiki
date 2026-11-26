@@ -26,6 +26,6 @@ A client-side estimate at list prices. Your invoice is the final authority.
 
 ## Second currency
 
-If you set one in [[Setup]], the converted value uses your fixed rate. No live rates are fetched.
+If you set one in [[Setup]], the converted value uses your fixed rate, or, if you opted in, the daily reference rate of the European Central Bank.
 
 Type `/tokenomics-explain` for this explanation inside Claude Code, in your setup language.
