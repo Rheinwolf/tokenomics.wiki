@@ -25,11 +25,13 @@ Tokenomics never waits for git and never shows an error for it:
 
 - **Git not installed** or the folder is not a repository: project, branch and changed lines are simply left out. The rest of the bar works as usual.
 - **Git is slow** (very large repositories): each git command is stopped after 5 seconds. Branch and changed lines are then left out until the next refresh, which tries again.
-- **Unusual output** (cut-off lines, odd file names, Unicode): lines Tokenomics cannot read are skipped, never guessed.
+- **Unusual output** (cut-off lines, odd file names): lines Tokenomics cannot read are skipped, never guessed. File names with umlauts or other non-English letters show as they are.
 
 ## Offline or the ECB is unreachable
 
-With the daily ECB rate switched on, the converted value uses the last rate fetched that day. If there is none, only dollars are shown. Nothing blocks the bar, and Tokenomics tries again later.
+With the daily ECB rate switched on, Tokenomics asks the ECB at most once per day. If that download fails, the converted value keeps the last rate it has; if there is none, only dollars are shown. Nothing blocks the bar. The next try is the following day, or right away when you run `/tokenomics-setup` again.
+
+The ECB lists about 30 currencies. For one it does not list, the setup says so at the end; choose a fixed rate instead.
 
 ## Odd numbers from Claude Code
 
