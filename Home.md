@@ -3,7 +3,7 @@
 *Token + economics:* a calm bar above the Claude Code prompt that shows what your session costs and how much of your limits it uses.
 
 ```
-Tokenomics 0.7.1 · 1h30m · API value this session: $4.37 · covered by subscription · 5h limit 41% · resets in 1h59m · 7d limit 17% · resets in 3d11h · context 38% · Opus 5.5 · my-project · main ✗
+Tokenomics 0.7.2 · 1h30m · API value this session: $4.37 · covered by subscription · 5h limit 41% · resets in 1h59m · 7d limit 17% · resets in 3d11h · context 38% · Opus 5.5 · my-project · main ✗
 ```
 
 ## Start here
@@ -20,7 +20,7 @@ Tokenomics 0.7.1 · 1h30m · API value this session: $4.37 · covered by subscri
 
 ## More
 
-- [[Privacy and security]]: what Tokenomics reads, runs and stores (it sends nothing about you; internet only if you opt in to the daily ECB rate)
+- [[Privacy and security]]: what Tokenomics reads, runs and stores (it sends nothing about you; internet only if you opt in to the daily ECB rate or the Fable weekly limit)
 - [[Troubleshooting]]: the bar does not show, a command is missing, …
 - [[FAQ]]
 - [[Translations]]: languages and how to help

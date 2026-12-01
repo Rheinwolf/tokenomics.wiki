@@ -36,7 +36,11 @@ The cost turns yellow `△` at the first amount and red `▲` at the second, in 
 
 ## Limit notice
 
-*Yes* shows a short notice when a 5h or 7d limit goes above 75 %, once per limit and reset period. Only asked if usage limits are shown.
+*Yes* shows a short notice when a 5h, 7d or Fable weekly limit goes above 75 %, once per limit and reset period. Only asked if usage limits are shown.
+
+## Fable weekly limit
+
+*Yes* shows your Fable weekly limit behind the model name, e.g. `Fable 5.2 · 7d limit 42%`, only while Fable is the model. Claude Code does not pass this limit to plugins, so Tokenomics asks Anthropic for it: the same request `/usage` makes, at most about every 5 minutes, only on a Claude subscription and not in compact mode, with your login added by Claude Code (Tokenomics never sees the token). See [[Privacy and security]]. Only asked if limits and model are shown; anything but an explicit *Yes* leaves it off.
 
 ## Second currency
 
@@ -57,4 +61,4 @@ If the ECB has no rate for your currency, or you are offline, the converted valu
 
 ## Saved for every session
 
-Your choices are stored in Claude Code's local plugin store and apply to every session. `/tokenomics-reset` goes back to the defaults (everything visible, USD only, no cost warning, limit notice on) and keeps your language.
+Your choices are stored in Claude Code's local plugin store and apply to every session. `/tokenomics-reset` goes back to the defaults (everything visible, USD only, no cost warning, limit notice on, no Fable weekly limit) and keeps your language.
