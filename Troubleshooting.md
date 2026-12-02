@@ -41,6 +41,10 @@ Negative, missing or invalid figures are hidden, never shown as `NaN` or `-1%`. 
 
 The figure is a client-side estimate at list prices. See [[The cost figure]].
 
+## Other chats still show an old version
+
+Claude Code does not update plugins from marketplaces you added unless auto-update is on for them. Run the update script, one line in PowerShell or a terminal, from [Installation → Updating](Installation#updating), then restart the Claude app or start a new session. The bar starts with its version, so you can see which one is running.
+
 ## My setup was reset after an update
 
 Version 0.4.2 changed the install name to `tokenomics-bar`, so saved choices started fresh once. Run `/tokenomics-setup` again.

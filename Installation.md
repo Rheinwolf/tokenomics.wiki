@@ -56,11 +56,40 @@ claude --plugin-dir ./tokenomics
 
 Details in [CONTRIBUTING.md](https://github.com/Rheinwolf/tokenomics/blob/main/CONTRIBUTING.md).
 
+## Updating
+
+Claude Code does not update plugins from marketplaces you added yourself unless auto-update is on for that marketplace, so an install can stay on an old version. The update script brings every Tokenomics install on the computer to the newest version: the user install, and project or local installs in their own folders. It only runs Claude Code's own plugin commands (`claude plugin list`, `claude plugin marketplace update`, `claude plugin update`) and says plainly when something could not be updated, for example offline. On Windows it also finds the copy of Claude Code that comes with the desktop app; on macOS and Linux it needs the `claude` command.
+
+Windows (PowerShell):
+
+```powershell
+irm https://raw.githubusercontent.com/Rheinwolf/tokenomics/main/update.ps1 | iex
+```
+
+macOS and Linux (needs the `claude` command):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Rheinwolf/tokenomics/main/update.sh | sh
+```
+
+Prefer to read it first? Download [`update.ps1`](https://github.com/Rheinwolf/tokenomics/blob/main/update.ps1) or [`update.sh`](https://github.com/Rheinwolf/tokenomics/blob/main/update.sh), look at it, and run it with its full path, e.g. `powershell -ExecutionPolicy Bypass -File "$HOME\Downloads\update.ps1"` or `sh ~/Downloads/update.sh`. Then restart the Claude app or start a new session; the bar starts with its version.
+
+An install from before 0.4.2 (plugin `tokenomics`, marketplace `tokenomics`) cannot be updated in place; the script recognises it and prints the three commands that replace it.
+
+To get future versions without the script, switch on auto-update for the `rheinwolf` marketplace in Claude Code's plugin manager (*Turn on auto-update*, under `/plugin` → Marketplaces in a terminal session), where your Claude Code offers it.
+
+Without the script: in the desktop app via **+** → **Plugins**; in a terminal with
+
+```
+claude plugin marketplace update rheinwolf
+claude plugin update tokenomics-bar@rheinwolf
+```
+
 ## After installing
 
 - Run `/tokenomics-setup` once. Your choices are saved and apply in every session and project. Until then everything is visible and only USD is shown.
 - You can switch Tokenomics off any time in Claude Code's plugin management, also for single projects.
-- Updates arrive through the plugin management. The bar always starts with its version (`Tokenomics x.y.z`). All versions: [Releases](https://github.com/Rheinwolf/tokenomics/releases).
+- To update, see [Updating](#updating). The bar always starts with its version (`Tokenomics x.y.z`). All versions: [Releases](https://github.com/Rheinwolf/tokenomics/releases).
 
 ## Common problems
 
