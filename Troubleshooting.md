@@ -7,6 +7,13 @@
 - The bar hides itself while Claude Code reports no figures yet. Send one message and it appears.
 - If the band above the prompt is collapsed, expand it again.
 
+## The bar disappeared after a Claude Code update
+
+Tokenomics is built on Claude Code's mod interface, which Claude Code marks as Early Access: it may change between Claude Code releases without notice. If the bar is gone right after an update:
+
+- Look for the **grey line** described above and paste it into a [bug report](https://github.com/Rheinwolf/tokenomics/issues/new/choose), together with your Claude Code version.
+- Update Tokenomics (see [[Installation]]); a fix may already be out.
+
 ## A command is missing from the `/` list
 
 Claude Code reads the command list when a session starts. Start a new session. Until then the same functions work with a space: `/tokenomics setup`, `/tokenomics explain`, `/tokenomics reset`.
