@@ -54,4 +54,4 @@ Claude Code does not update plugins from marketplaces you added unless auto-upda
 
 ## My setup was reset after an update
 
-Version 0.4.2 changed the install name to `tokenomics-bar`, so saved choices started fresh once. Run `/tokenomics-setup` again.
+Version 0.11.0 changed the install name to `tokenomics-bar`, so saved choices started fresh once. Run `/tokenomics-setup` again.

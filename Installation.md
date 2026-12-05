@@ -74,7 +74,7 @@ curl -fsSL https://raw.githubusercontent.com/Rheinwolf/tokenomics/main/update.sh
 
 Prefer to read it first? Download [`update.ps1`](https://github.com/Rheinwolf/tokenomics/blob/main/update.ps1) or [`update.sh`](https://github.com/Rheinwolf/tokenomics/blob/main/update.sh), look at it, and run it with its full path, e.g. `powershell -ExecutionPolicy Bypass -File "$HOME\Downloads\update.ps1"` or `sh ~/Downloads/update.sh`. Then restart the Claude app or start a new session; the bar starts with its version.
 
-An install from before 0.4.2 (plugin `tokenomics`, marketplace `tokenomics`) cannot be updated in place; the script recognises it and prints the three commands that replace it.
+An install from before 0.11.0 (plugin `tokenomics`, marketplace `tokenomics`) cannot be updated in place; the script recognises it and prints the three commands that replace it.
 
 To get future versions without the script, switch on auto-update for the `rheinwolf` marketplace in Claude Code's plugin manager (*Turn on auto-update*, under `/plugin` → Marketplaces in a terminal session), where your Claude Code offers it.
 
